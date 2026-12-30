@@ -1,0 +1,7 @@
+{
+  "name": "index-years",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "description": "Mobile-first archival almanac of historical annual returns across six major global equity indices (1928-2025)."
+}
