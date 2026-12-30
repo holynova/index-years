@@ -1,11 +1,13 @@
 # Index Years
 
-[中文说明](README.zh-CN.md) · **Live Demo:** https://tools.xiaosang.cc/index-years/
+[中文说明](README.zh-CN.md) · **Live Demo:** https://tools.xiaosang.cc/index-years/ · **GitHub:** https://github.com/holynova/index-years
 
 A mobile-first archival almanac of historical annual price returns across six major global equity indices (**1928–2025**, 344 complete calendar-year records), built with zero frontend runtime dependencies.
 
 <p align="center">
   <img src="assets/screenshot.png" alt="Index Years mobile interface showing Nasdaq Composite decade grid in red/green mode" width="360">
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/qr.png" alt="QR code for https://tools.xiaosang.cc/index-years/" width="140">
 </p>
 
 ## What It Shows

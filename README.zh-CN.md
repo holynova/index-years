@@ -1,11 +1,13 @@
 # 指数年鉴（Index Years）
 
-[English](README.md) · **在线访问：** https://tools.xiaosang.cc/index-years/
+[English](README.md) · **在线访问：** https://tools.xiaosang.cc/index-years/ · **源码仓库：** https://github.com/holynova/index-years
 
 移动端高密度全球核心股指历年收益年鉴，收录六大主流市场指数 **1928–2025** 共 344 条完整自然年收益记录，纯静态零第三方前端依赖。
 
 <p align="center">
   <img src="assets/screenshot.png" alt="指数年鉴移动端界面：纳斯达克纯红绿十年历方阵" width="360">
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/qr.png" alt="扫描访问 https://tools.xiaosang.cc/index-years/" width="140">
 </p>
 
 ## 收录指数与来源
